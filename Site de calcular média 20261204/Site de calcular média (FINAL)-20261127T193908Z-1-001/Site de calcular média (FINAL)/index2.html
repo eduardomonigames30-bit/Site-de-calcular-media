@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resultado</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+  <main>
+    <section class="banner">
+      <div class="container">
+        <h1>Resultados!</h1>
+      </div>
+    </section>
+    
+    <section class="destaques container">
+      <p id="media"></p>
+      <p id="conceito"></p>
+    </section>
+     <style>
+    body {
+      background-image: url("https://plus.unsplash.com/premium_photo-1764705638704-1ffba903b479?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #474747;
+      background-blend-mode: lighten;
+    }
+  </style>
+    </section>
+  </main>
+
+  <script>
+  const media = sessionStorage.getItem("media");
+  const conceito = sessionStorage.getItem("conceito");
+
+  const elementoMedia = document.getElementById("media");
+  const elementoConceito = document.getElementById("conceito");
+
+  if (media === null || conceito === null) {
+    elementoMedia.textContent = "Nenhum resultado foi recebido.";
+    elementoConceito.textContent = "";
+  } else {
+    elementoMedia.textContent = `Média: ${media}`;
+    elementoMedia.style.color =  "#FFFFFF";
+    elementoConceito.textContent = `Conceito final: ${conceito}`;
+    elementoConceito.style.color = "#FFFFFF";
+  }
+</script>
+
+  <footer>
+      <p>© 2026 — Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
